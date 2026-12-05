@@ -15,7 +15,7 @@ export default function RsvpDialog({ phoneNumber, deadline }) {
       <button className="button button--gold" type="button" onClick={() => dialogRef.current.showModal()}>
         <Heart size={16} aria-hidden="true" />Confirmar asistencia
       </button>
-      <p className="rsvp-dialog__deadline">Antes del {deadline}</p>
+      <p className="rsvp-dialog__deadline">Favor de confirmar tu asistencia</p>
       <dialog className="rsvp-dialog__modal" ref={dialogRef} aria-labelledby="rsvp-title" onKeyDown={event => {
         if (event.key === 'Escape') {
           event.preventDefault()
