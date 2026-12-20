@@ -12,10 +12,10 @@ export default function RsvpDialog({ phoneNumber, deadline }) {
 
   return (
     <div className="rsvp-dialog">
-      <button className="button button--gold" type="button" onClick={() => dialogRef.current.showModal()}>
+      {/* <button className="button button--gold" type="button" onClick={() => dialogRef.current.showModal()}>
         <Heart size={16} aria-hidden="true" />Confirmar asistencia
-      </button>
-      <p className="rsvp-dialog__deadline">Favor de confirmar tu asistencia</p>
+      </button> */}
+      <p className="rsvp-dialog__deadline">La fecha límite de confirmación ha vencido, por lo que el cupo está completo. Agradecemos de corazón su atención</p>
       <dialog className="rsvp-dialog__modal" ref={dialogRef} aria-labelledby="rsvp-title" onKeyDown={event => {
         if (event.key === 'Escape') {
           event.preventDefault()
